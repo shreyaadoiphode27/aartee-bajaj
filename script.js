@@ -1,37 +1,40 @@
 
+/* MOBILE NAVIGATION */
+
 const menuToggle = document.getElementById("menuToggle");
 const navbar = document.getElementById("navbar");
 
-menuToggle.addEventListener("click", function () {
+if (menuToggle && navbar) {
 
-    navbar.classList.toggle("active");
+    menuToggle.addEventListener("click", function () {
 
-    const isOpen = navbar.classList.contains("active");
+        const isOpen = navbar.classList.toggle("active");
 
-    menuToggle.setAttribute("aria-expanded", isOpen);
+        menuToggle.textContent = isOpen ? "✕" : "☰";
 
-    menuToggle.textContent = isOpen ? "✕" : "☰";
-
-});
-
-// Close mobile menu after clicking a link
-document.querySelectorAll(".navbar a").forEach(function(link) {
-
-    link.addEventListener("click", function() {
-
-        navbar.classList.remove("active");
-
-        menuToggle.setAttribute("aria-expanded", "false");
-
-        menuToggle.textContent = "☰";
+        menuToggle.setAttribute("aria-expanded", isOpen);
 
     });
 
-});
+    // Close menu after selecting a section
 
-/* =========================
-   TESTIMONIAL CAROUSEL
-========================= */
+    navbar.querySelectorAll("a").forEach(function (link) {
+
+        link.addEventListener("click", function () {
+
+            navbar.classList.remove("active");
+
+            menuToggle.textContent = "☰";
+
+            menuToggle.setAttribute("aria-expanded", "false");
+
+        });
+
+    });
+
+}
+
+/* TESTIMONIAL CAROUSEL */
 
 const testimonialTrack =
     document.getElementById("testimonialTrack");
@@ -45,155 +48,95 @@ const testimonialNext =
 const testimonialDots =
     document.querySelectorAll(".testimonial-dot");
 
-if (testimonialTrack && testimonialPrev && testimonialNext) {
+if (testimonialTrack) {
 
-    const testimonialCards =
+    const cards =
         testimonialTrack.querySelectorAll(".testimonial-card");
 
-    let currentTestimonial = 0;
-    let autoScroll;
-
-    function getCardWidth() {
-
-        const card = testimonialCards[0];
-
-        const gap = parseFloat(
-            getComputedStyle(testimonialTrack).gap
-        ) || 0;
-
-        return card.getBoundingClientRect().width + gap;
-
-    }
+    let currentIndex = 0;
 
     function showTestimonial(index) {
 
-        currentTestimonial =
-            (index + testimonialCards.length) %
-            testimonialCards.length;
+        if (!cards.length) return;
 
-        testimonialTrack.scrollTo({
-            left: currentTestimonial * getCardWidth(),
-            behavior: "smooth"
+        currentIndex =
+            (index + cards.length) % cards.length;
+
+        cards[currentIndex].scrollIntoView({
+            behavior: "smooth",
+            block: "nearest",
+            inline: "start"
         });
 
-        testimonialDots.forEach((dot, i) => {
+        testimonialDots.forEach(function (dot, i) {
 
             dot.classList.toggle(
                 "active",
-                i === currentTestimonial
+                i === currentIndex
             );
 
         });
 
     }
 
-    testimonialNext.addEventListener("click", () => {
-        showTestimonial(currentTestimonial + 1);
-    });
+    if (testimonialNext) {
 
-    testimonialPrev.addEventListener("click", () => {
-        showTestimonial(currentTestimonial - 1);
-    });
+        testimonialNext.addEventListener("click", function () {
+            showTestimonial(currentIndex + 1);
+        });
 
-    testimonialDots.forEach((dot, index) => {
+    }
 
-        dot.addEventListener("click", () => {
+    if (testimonialPrev) {
+
+        testimonialPrev.addEventListener("click", function () {
+            showTestimonial(currentIndex - 1);
+        });
+
+    }
+
+    testimonialDots.forEach(function (dot, index) {
+
+        dot.addEventListener("click", function () {
             showTestimonial(index);
         });
 
     });
 
-    function startAutoScroll() {
-
-        stopAutoScroll();
-
-        autoScroll = setInterval(() => {
-
-            showTestimonial(currentTestimonial + 1);
-
-        }, 5000);
-
-    }
-
-    function stopAutoScroll() {
-
-        clearInterval(autoScroll);
-
-    }
-
-    // Pause when the visitor interacts
-    testimonialTrack.addEventListener(
-        "mouseenter",
-        stopAutoScroll
-    );
-
-    testimonialTrack.addEventListener(
-        "mouseleave",
-        startAutoScroll
-    );
-
-    testimonialTrack.addEventListener(
-        "touchstart",
-        stopAutoScroll,
-        { passive: true }
-    );
-
-    testimonialTrack.addEventListener(
-        "touchend",
-        startAutoScroll,
-        { passive: true }
-    );
-
-    testimonialTrack.addEventListener(
-        "focusin",
-        stopAutoScroll
-    );
-
-    testimonialTrack.addEventListener(
-        "focusout",
-        startAutoScroll
-    );
-
-    // Pause when browser tab is hidden
-    document.addEventListener("visibilitychange", () => {
-
-        if (document.hidden) {
-            stopAutoScroll();
-        } else {
-            startAutoScroll();
-        }
-
-    });
-
-    startAutoScroll();
-
 }
 
-/* =========================
-   FAQ ACCORDION
-========================= */
+/* FAQ ACCORDION */
 
 const faqItems = document.querySelectorAll(".faq-item");
 
-faqItems.forEach(function(item) {
+faqItems.forEach(function (item) {
 
     const question = item.querySelector(".faq-question");
 
-    question.addEventListener("click", function() {
+    if (!question) return;
+
+    question.setAttribute("aria-expanded", "false");
+
+    question.addEventListener("click", function () {
 
         const isOpen = item.classList.contains("active");
 
-        // Close all other questions
-        faqItems.forEach(function(otherItem) {
+        faqItems.forEach(function (otherItem) {
 
             otherItem.classList.remove("active");
 
-            otherItem.querySelector(".faq-question")
-                .setAttribute("aria-expanded", "false");
+            const otherQuestion =
+                otherItem.querySelector(".faq-question");
+
+            if (otherQuestion) {
+                otherQuestion.setAttribute(
+                    "aria-expanded",
+                    "false"
+                );
+            }
 
         });
 
-        // Open selected question
         if (!isOpen) {
 
             item.classList.add("active");
@@ -205,8 +148,37 @@ faqItems.forEach(function(item) {
     });
 
 });
+/* REMOVE EMPTY OR BROKEN INSTAGRAM IMAGES */
 
-// Initialise accessible accordion buttons
-document.querySelectorAll(".faq-question").forEach(function(button) {
-    button.setAttribute("aria-expanded", "false");
+document.addEventListener("DOMContentLoaded", function () {
+
+    const instagramGrid = document.querySelector(
+        ".instagram-section .instagram-grid"
+    );
+
+    if (!instagramGrid) return;
+
+    const galleryItems = instagramGrid.children;
+
+    Array.from(galleryItems).forEach(function (item) {
+
+        const image = item.querySelector("img");
+
+        // Remove tiles without an image
+        if (!image) {
+            item.style.display = "none";
+            return;
+        }
+
+        // Remove images that fail to load
+        if (image.complete && image.naturalWidth === 0) {
+            item.style.display = "none";
+        } else {
+            image.addEventListener("error", function () {
+                item.style.display = "none";
+            });
+        }
+
+    });
+
 });
