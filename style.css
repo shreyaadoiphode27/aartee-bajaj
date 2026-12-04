@@ -4327,3 +4327,377 @@ header {
         height: 165px;
     }
 }
+
+/* PREMIUM INSTAGRAM BUTTON */
+
+.hero-instagram-button {
+    width: 100%;
+    min-height: 78px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+
+    margin-top: 18px;
+    padding: 18px 24px;
+
+    border: 1.5px solid #B8975B;
+    border-radius: 60px;
+
+    background: transparent;
+    color: #3D3A36;
+
+    font-family: 'Lato', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+}
+
+.instagram-button-icon {
+    width: 27px;
+    height: 27px;
+    flex-shrink: 0;
+    color: #A8894E;
+}
+
+.instagram-arrow {
+    font-size: 22px;
+    color: #3D3A36;
+}
+
+.hero-instagram-button:hover {
+    background: #B8975B;
+    color: #ffffff;
+}
+
+.hero-instagram-button:hover .instagram-button-icon,
+.hero-instagram-button:hover .instagram-arrow {
+    color: #ffffff;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .hero-instagram-button {
+        min-height: 62px;
+        padding: 14px 12px;
+        margin-top: 14px;
+        gap: 9px;
+        font-size: 15px;
+        border-radius: 50px;
+    }
+
+    .instagram-button-icon {
+        width: 23px;
+        height: 23px;
+    }
+
+    .instagram-arrow {
+        font-size: 18px;
+    }
+
+}
+
+/* HERO BUTTONS - MATCH THE CLIENT REFERENCE */
+
+.hero-buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+    width: 100%;
+}
+
+.hero-buttons .primary-button,
+.hero-buttons .secondary-button,
+.hero-buttons .hero-instagram-button {
+    width: 100%;
+    min-height: 76px;
+    box-sizing: border-box;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 60px;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+/* Instagram button should look like Connect With Me */
+
+.hero-buttons .hero-instagram-button {
+    background: transparent;
+    color: #3D3A36;
+    border: 1.5px solid #B8975B;
+    gap: 12px;
+    padding: 16px 20px;
+}
+
+.hero-buttons .instagram-button-icon {
+    width: 27px;
+    height: 27px;
+    color: #A8894E;
+    flex-shrink: 0;
+}
+
+.hero-buttons .instagram-arrow {
+    color: #3D3A36;
+    font-size: 22px;
+}
+
+.hero-buttons .hero-instagram-button:hover {
+    background: #B8975B;
+    color: white;
+}
+
+.hero-buttons .hero-instagram-button:hover .instagram-button-icon,
+.hero-buttons .hero-instagram-button:hover .instagram-arrow {
+    color: white;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .hero-buttons {
+        gap: 13px;
+    }
+
+    .hero-buttons .primary-button,
+    .hero-buttons .secondary-button,
+    .hero-buttons .hero-instagram-button {
+        min-height: 62px;
+        font-size: 16px;
+        padding: 13px 12px;
+    }
+
+    .hero-buttons .instagram-button-icon {
+        width: 23px;
+        height: 23px;
+    }
+}
+
+/* HERO INSTAGRAM BUTTON */
+
+.hero-instagram-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    width: 100%;
+    min-height: 64px;
+    margin-top: 18px;
+    padding: 16px 24px;
+
+    background: #B8975B;
+    color: #ffffff;
+
+    border: 1px solid #B8975B;
+    border-radius: 50px;
+
+    font-family: 'Lato', sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.instagram-button-icon {
+    width: 23px;
+    height: 23px;
+    flex-shrink: 0;
+}
+
+.instagram-arrow {
+    font-size: 19px;
+    line-height: 1;
+}
+
+.hero-instagram-button:hover {
+    background: #A98A50;
+    border-color: #A98A50;
+    color: #ffffff;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .hero-instagram-button {
+        width: 100%;
+        min-height: 58px;
+        padding: 14px 12px;
+        margin-top: 16px;
+        gap: 9px;
+        font-size: 15px;
+    }
+
+    .instagram-button-icon {
+        width: 21px;
+        height: 21px;
+    }
+
+    .instagram-arrow {
+        font-size: 17px;
+    }
+
+}
+
+/* RESTORE HERO TWO-COLUMN LAYOUT */
+
+.hero {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    align-items: stretch;
+}
+
+.hero-content {
+    min-width: 0;
+}
+
+.hero-image {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    width: 100%;
+    min-height: 610px;
+    height: 100%;
+    padding: 28px 25px 28px 0;
+}
+
+.hero-image img {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    width: 100%;
+    height: 100%;
+    min-height: 610px;
+    object-fit: cover;
+    object-position: center 28%;
+}
+
+/* INSTAGRAM BUTTON */
+
+.hero-instagram-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+    min-height: 58px;
+    margin-top: 12px;
+    padding: 14px 20px;
+    background: #B8975B;
+    color: white;
+    border: 1px solid #B8975B;
+    border-radius: 50px;
+    font-size: 15px;
+    text-decoration: none;
+    text-align: center;
+}
+
+.instagram-button-icon {
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+}
+
+.instagram-arrow {
+    font-size: 18px;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .hero {
+        display: flex !important;
+        flex-direction: column;
+    }
+
+    .hero-image {
+        display: block !important;
+        width: calc(100% - 34px);
+        min-height: 0;
+        height: 390px;
+        margin: 0 17px 25px;
+        padding: 0;
+    }
+
+    .hero-image img {
+        width: 100%;
+        height: 100%;
+        min-height: 0;
+        object-fit: cover;
+        object-position: center 25%;
+    }
+
+    .hero-instagram-button {
+        font-size: 14px;
+        min-height: 54px;
+    }
+}
+
+/* FINAL HERO IMAGE ALIGNMENT - DESKTOP */
+
+.hero {
+    align-items: center !important;
+}
+
+.hero-image {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    padding: 25px !important;
+    min-height: 0 !important;
+    height: 100% !important;
+}
+
+.hero-image img {
+    display: block !important;
+    width: 100% !important;
+    max-width: 530px !important;
+    height: auto !important;
+    max-height: 680px !important;
+    min-height: 0 !important;
+    object-fit: contain !important;
+    object-position: center center !important;
+    margin: auto !important;
+}
+
+/* MOBILE IMAGE ALIGNMENT */
+
+@media (max-width: 700px) {
+
+    .hero {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+    }
+
+    .hero-image {
+        width: 100% !important;
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+        height: auto !important;
+        min-height: 0 !important;
+        margin: 20px auto 30px !important;
+        padding: 0 20px !important;
+    }
+
+    .hero-image img {
+        width: 100% !important;
+        max-width: 430px !important;
+        height: auto !important;
+        max-height: none !important;
+        min-height: 0 !important;
+        object-fit: contain !important;
+        object-position: center center !important;
+        border-radius: 18px;
+    }
+}
