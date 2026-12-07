@@ -5853,3 +5853,66 @@ header {
         margin-left: 0 !important;
     }
 }
+/* FIX MOBILE HEADER MENU OVERLAPPING */
+
+@media (max-width: 600px) {
+
+    .header .header-main {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        width: 100%;
+        padding: 12px 10px !important;
+        gap: 8px;
+        box-sizing: border-box;
+    }
+
+    .header .logo {
+        flex: 1 1 auto;
+        min-width: 0;
+    }
+
+    .header .logo-link {
+        display: flex;
+        align-items: center;
+        min-width: 0;
+    }
+
+    .header .logo-img {
+        width: 85px !important;
+        min-width: 85px !important;
+        max-width: 85px !important;
+        flex-shrink: 0;
+    }
+
+    .header .logo-brand-text {
+        margin-left: 8px !important;
+        padding-left: 9px !important;
+        min-width: 0;
+    }
+
+    .header .logo-brand-name {
+        font-size: 27px !important;
+        white-space: nowrap;
+        font-weight: 500 !important;
+    }
+
+    .header .logo-brand-tagline {
+        font-size: 8px !important;
+        white-space: nowrap;
+    }
+
+    .header .menu-toggle {
+        position: relative !important;
+        flex: 0 0 38px !important;
+        width: 38px !important;
+        min-width: 38px !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        z-index: 10;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 25px;
+    }
+}
