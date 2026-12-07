@@ -4701,3 +4701,1155 @@ header {
         border-radius: 18px;
     }
 }
+/* =================================
+   NEW AARTEE BAJAJ HEADER
+================================= */
+
+.header {
+    width: 100%;
+    background: #fffaf2;
+    position: relative;
+    z-index: 1000;
+    display: block;
+    padding: 0;
+    border-bottom: 1px solid #e5dccb;
+    box-shadow: none;
+}
+
+/* Main logo and hamburger row */
+.header-main {
+    width: 100%;
+    min-height: 155px;
+    padding: 15px 5.5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+
+/* Logo */
+.header .logo {
+    display: flex;
+    align-items: center;
+    margin: 0;
+}
+
+.header .logo a {
+    display: flex;
+    align-items: center;
+}
+
+.header .logo-img {
+    display: block;
+    width:  min(750px, 75vw);
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Hamburger */
+.header .menu-toggle {
+    display: block;
+    background: transparent;
+    border: none;
+    color: #29251c;
+    font-size: 43px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 8px;
+    margin-left: 20px;
+}
+
+/* Professional titles strip */
+.header-tagline {
+    width: 100%;
+    min-height: 65px;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    background: #fffaf2;
+    border-top: 1px solid #e8dfd0;
+
+    color: #98701f;
+    font-family: 'Lato', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    text-align: center;
+}
+
+.header-tagline span {
+    color: #b18a3b;
+}
+
+/* Navigation dropdown */
+.header .navbar {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 5%;
+    width: 240px;
+    padding: 15px;
+    background: #fffaf2;
+    border: 1px solid #e5dccb;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.10);
+    flex-direction: column;
+    gap: 0;
+}
+
+.header .navbar.active {
+    display: flex;
+}
+
+.header .navbar a {
+    display: block;
+    padding: 12px 10px;
+    color: #3c3325;
+    text-decoration: none;
+    font-size: 15px;
+    border-bottom: 1px solid #eee5d7;
+}
+
+.header .navbar a:last-child {
+    border-bottom: none;
+}
+
+/* Mobile adjustments */
+@media (max-width: 600px) {
+
+    .header-main {
+        min-height: 105px;
+        padding: 12px 18px;
+    }
+
+    .header .logo-img {
+        width:  min(75vw, 430px);
+    }
+
+    .header .menu-toggle {
+        font-size: 34px;
+        margin-left: 8px;
+    }
+
+    .header-tagline {
+        min-height: 55px;
+        padding: 12px 10px;
+        gap: 6px 9px;
+        font-size: 11px;
+        letter-spacing: 1.2px;
+        line-height: 1.7;
+    }
+}
+/* =================================
+   MOBILE AND TABLET HEADER FIX
+================================= */
+
+@media (max-width: 900px) {
+
+    .header {
+        display: block !important;
+        width: 100%;
+        overflow: visible;
+        background: #fffaf2;
+    }
+
+    .header-main {
+        display: flex !important;
+        flex-direction: row !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        width: 100% !important;
+        min-height: 105px;
+        padding: 10px 18px !important;
+        gap: 10px;
+    }
+
+    /* Logo and brand name */
+    .header .logo {
+        display: flex !important;
+        align-items: center;
+        flex: 1;
+        min-width: 0;
+    }
+
+    .header .logo-link {
+        display: flex !important;
+        flex-direction: row;
+        align-items: center;
+        gap: 10px;
+        text-decoration: none;
+    }
+
+    .header .logo-img {
+        width: 75px !important;
+        height: 75px !important;
+        max-width: 75px !important;
+        object-fit: contain;
+        flex-shrink: 0;
+    }
+
+    .logo-brand-text {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 3px;
+    }
+
+    .logo-brand-name {
+        color: #29251c;
+        font-family: 'Cormorant Garamond', serif;
+        font-size: clamp(23px, 5vw, 34px);
+        font-weight: 600;
+        white-space: nowrap;
+    }
+
+    .logo-brand-tagline {
+        color: #98701f;
+        font-family: 'Lato', sans-serif;
+        font-size: 9px;
+        letter-spacing: 2px;
+        white-space: nowrap;
+    }
+
+    /* Hamburger at the right */
+    .header .menu-toggle {
+        display: block !important;
+        position: static !important;
+        flex-shrink: 0;
+        margin: 0 !important;
+        padding: 5px !important;
+        font-size: 34px !important;
+        color: #29251c;
+    }
+
+    /* Professional titles in their own full-width strip */
+    .header-tagline {
+        position: static !important;
+        display: flex !important;
+        width: 100% !important;
+        min-height: 55px;
+        flex-direction: row !important;
+        justify-content: center !important;
+        align-items: center !important;
+        flex-wrap: wrap !important;
+        padding: 10px 12px !important;
+        gap: 5px 8px !important;
+        text-align: center;
+        background: #fffaf2;
+        border-top: 1px solid #e8dfd0;
+
+        color: #98701f;
+        font-size: 10px !important;
+        letter-spacing: 1.2px !important;
+        line-height: 1.6;
+    }
+
+    .header-tagline span {
+        display: inline;
+    }
+
+    .header .navbar {
+        top: 100%;
+        right: 12px;
+        left: auto;
+        width: 230px;
+    }
+}
+
+/* Smaller phones */
+@media (max-width: 400px) {
+
+    .header-main {
+        min-height: 90px;
+        padding: 8px 12px !important;
+    }
+
+    .header .logo-img {
+        width: 62px !important;
+        height: 62px !important;
+        max-width: 62px !important;
+    }
+
+    .header .logo-link {
+        gap: 7px;
+    }
+
+    .logo-brand-name {
+        font-size: 23px;
+    }
+
+    .logo-brand-tagline {
+        font-size: 8px;
+        letter-spacing: 1.5px;
+    }
+
+    .header-tagline {
+        font-size: 9px !important;
+        gap: 4px 6px !important;
+    }
+}
+/* =====================================
+   DESKTOP HEADER - BRAND NAME FIX
+===================================== */
+
+@media (min-width: 901px) {
+
+    .header-main {
+        display: flex !important;
+        flex-direction: row !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        min-height: 175px;
+        padding: 15px 5.5% !important;
+    }
+
+    .header .logo {
+        display: flex !important;
+        align-items: center;
+        flex: 1;
+    }
+
+    .header .logo-link {
+        display: flex !important;
+        flex-direction: row !important;
+        align-items: center !important;
+        gap: 25px;
+        text-decoration: none !important;
+    }
+
+    .header .logo-img {
+        width: 145px !important;
+        height: 145px !important;
+        max-width: 145px !important;
+        object-fit: contain;
+        flex-shrink: 0;
+    }
+
+    .logo-brand-text {
+        display: flex !important;
+        flex-direction: column;
+        justify-content: center;
+        gap: 5px;
+    }
+
+    .logo-brand-name {
+        display: block;
+        color: #211d16 !important;
+        font-family: 'Cormorant Garamond', serif;
+        font-size: 72px;
+        font-weight: 500;
+        line-height: 1;
+        white-space: nowrap;
+    }
+
+    .logo-brand-tagline {
+        display: block;
+        color: #98701f !important;
+        font-family: 'Lato', sans-serif;
+        font-size: 20px;
+        font-weight: 500;
+        letter-spacing: 7px;
+        white-space: nowrap;
+    }
+
+    .header .menu-toggle {
+        display: block !important;
+        flex-shrink: 0;
+        font-size: 43px;
+        margin-left: 25px;
+    }
+
+    .header-tagline {
+        min-height: 65px;
+        font-size: 17px;
+        letter-spacing: 2.5px;
+    }
+}
+
+/* Remove default link styling */
+.header .logo-link,
+.header .logo-link:hover,
+.header .logo-link:visited {
+    text-decoration: none !important;
+}
+/* Decorative card beside Service 05 */
+
+.service-quote-card {
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    overflow: hidden;
+    padding: 0;
+    height: 100%;
+}
+
+.service-quote-card img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: inherit;
+}
+
+/* Equal-sized cards in the mobile two-column layout */
+@media (max-width: 600px) {
+    .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: stretch;
+        gap: 14px;
+    }
+
+    .services-grid > .service-card {
+        width: 100%;
+        min-width: 0;
+        height: 100%;
+    }
+
+    .service-quote-card {
+        min-height: 100%;
+    }
+}
+/* Decorative service card */
+.service-quote-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 0;
+    background: #fff;
+    border: 1px solid #e8dfd0;
+    border-radius: 20px;
+    height: 100%;
+}
+
+.service-quote-card .service-image {
+    width: 100%;
+    height: 190px;
+    overflow: hidden;
+}
+
+.service-quote-card .service-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.service-quote-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px 12px;
+    color: #30271e;
+}
+
+.service-quote-content p {
+    color: #a98a3e;
+    font-size: 30px;
+    margin: 0 0 12px;
+}
+
+.service-quote-content h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(18px, 2vw, 27px);
+    font-style: italic;
+    line-height: 1.25;
+    font-weight: 500;
+    margin: 0;
+}
+
+.service-quote-content span {
+    color: #a98a3e;
+    font-size: 30px;
+    margin-top: 15px;
+}
+
+/* =====================================
+   SERVICES SECTION - FINAL CARD LAYOUT
+===================================== */
+
+/* MAIN GRID - LAPTOP */
+
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    max-width: 1450px;
+    margin: auto;
+    align-items: stretch;
+}
+
+/* ALL SERVICE CARDS */
+
+.service-card {
+    width: 100%;
+    min-width: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background-color: #FCFAF6;
+    border: 1px solid #E6D9C8;
+    border-radius: 13px;
+    box-shadow: 0 5px 18px rgba(82, 63, 39, 0.06);
+}
+
+/* SERVICE IMAGES */
+
+.service-image {
+    width: 100%;
+    height: 230px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.service-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+/* DECORATIVE QUOTE CARD */
+
+.service-card.service-quote-card {
+    padding: 0;
+    min-width: 0;
+    overflow: hidden;
+    display: flex;
+    align-self: stretch;
+    background-color: #FCFAF6;
+}
+
+.service-quote-card img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 100%;
+    object-fit: cover;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+    .services-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .services-section {
+        padding: 40px 4%;
+    }
+
+    .services-heading h2 {
+        font-size: 35px;
+    }
+
+    .services-heading > p:last-child {
+        font-size: 13px;
+    }
+
+    .services-container {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        align-items: stretch;
+    }
+
+    .service-card {
+        min-width: 0;
+        height: 100%;
+        border-radius: 12px;
+    }
+
+    .service-image {
+        height: 125px;
+    }
+
+    .service-card-content {
+        padding: 13px 10px;
+    }
+
+    .service-number {
+        font-size: 8px;
+        letter-spacing: 0.8px;
+    }
+
+    .service-card-content h3 {
+        font-size: 17px;
+        line-height: 1.15;
+    }
+
+    .service-investment {
+        padding-top: 12px;
+    }
+
+    .service-investment span {
+        font-size: 9px;
+    }
+
+    .service-investment strong {
+        font-size: 17px;
+    }
+
+    .service-button {
+        font-size: 9px;
+        padding: 10px 4px;
+    }
+
+    /* QUOTE ARTWORK MATCHES LIFE COACHING CARD */
+
+    .service-quote-card {
+        min-height: 100%;
+        padding: 0;
+    }
+
+    .service-quote-card img {
+        width: 100%;
+        height: 100%;
+        min-height: 100%;
+        object-fit: cover;
+    }
+}
+/* DECORATIVE QUOTE CARD */
+
+.service-quote-card {
+    background: #FCFAF6;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border-radius: 13px;
+}
+
+.service-quote-image {
+    width: 100%;
+    height: 230px;
+    overflow: hidden;
+}
+
+.service-quote-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.service-quote-content {
+    flex: 1;
+    min-height: 290px;
+    padding: 25px 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.service-quote-content h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 27px;
+    font-weight: 500;
+    font-style: italic;
+    line-height: 1.15;
+    color: #29251F;
+    margin: 22px 0;
+}
+
+.quote-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 85%;
+    color: #A88A53;
+}
+
+.quote-divider span:first-child,
+.quote-divider span:last-child {
+    height: 1px;
+    background: #B5A078;
+    flex: 1;
+}
+
+.quote-sun {
+    font-size: 27px;
+}
+
+.quote-lotus {
+    font-size: 30px;
+}
+
+.quote-bottom {
+    margin-top: 5px;
+}
+
+/* MOBILE SERVICE CARDS */
+
+@media (max-width: 600px) {
+
+    .services-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .service-image,
+    .service-quote-image {
+        height: 125px;
+    }
+
+    .service-card-content {
+        padding: 14px 11px;
+    }
+
+    .service-card-content h3 {
+        font-size: 19px;
+        line-height: 1.12;
+    }
+
+    .service-card-content h4 {
+        font-size: 16px;
+    }
+
+    .service-card-content li {
+        font-size: 10px;
+    }
+
+    .service-investment strong {
+        font-size: 17px;
+    }
+
+    .service-button {
+        font-size: 9px;
+        padding: 10px 5px;
+    }
+
+    .service-quote-content {
+        min-height: 190px;
+        padding: 15px 8px;
+    }
+
+    .service-quote-content h3 {
+        font-size: 19px;
+        line-height: 1.2;
+        margin: 15px 0;
+    }
+
+    .quote-sun {
+        font-size: 21px;
+    }
+
+    .quote-lotus {
+        font-size: 23px;
+    }
+
+    .quote-divider {
+        gap: 7px;
+        width: 95%;
+    }
+}
+/* FIX SPACING IN ANCIENT WISDOM INSTAGRAM CARD */
+
+.instagram-item .instagram-overlay {
+    gap: 16px;
+}
+
+.instagram-item .instagram-icon {
+    flex: 0 0 32px;
+    width: 32px;
+    text-align: center;
+    margin-right: 5px;
+}
+
+@media (max-width: 600px) {
+    .instagram-item .instagram-overlay {
+        gap: 10px;
+        padding: 8px 10px;
+    }
+
+    .instagram-item .instagram-icon {
+        flex-basis: 25px;
+        width: 25px;
+        margin-right: 3px;
+    }
+}
+.instagram-overlay p {
+    margin: 0;
+    flex: 1;
+    line-height: 1.4;
+}
+
+.instagram-overlay .instagram-icon {
+    flex-shrink: 0;
+    margin-right: 5px;
+}
+/* SLIGHTLY INCREASE LOGO SIZE */
+.logo img {
+    width: 140px !important;
+    height: auto !important;
+    max-width: none !important;
+    object-fit: contain;
+}
+
+/* LOGO SIZE ON MOBILE */
+@media (max-width: 600px) {
+    .logo img {
+        width: 130px !important;
+    }
+}
+/* MAKE HEADER LOGO MORE VISIBLE */
+.header-main .logo img {
+    width: 175px !important;
+    min-width: 175px !important;
+    max-width: 175px !important;
+    height: auto !important;
+    transform: scale(1.15);
+    transform-origin: left center;
+}
+
+/* MOBILE LOGO */
+@media (max-width: 600px) {
+    .header-main .logo img {
+        width: 155px !important;
+        min-width: 155px !important;
+        max-width: 155px !important;
+        transform: scale(1.1);
+        transform-origin: left center;
+    }
+}
+/* ===== MAIN HEADER ===== */
+/* ===== HEADER ===== */
+
+.header-main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 12px 3%;
+    box-sizing: border-box;
+    min-height: 145px;
+}
+
+/* LOGO */
+
+.header-main .logo {
+    margin: 0 !important;
+    padding: 0 !important;
+    flex-shrink: 0;
+}
+
+.header-main .logo-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+/* LOGO IMAGE */
+
+.header-main .logo-img {
+    width: 175px !important;
+    min-width: 175px !important;
+    max-width: 175px !important;
+    height: auto !important;
+    display: block;
+    transform: none !important;
+}
+
+/* GOLDEN DIVIDER */
+
+.header-main .logo-brand-text {
+    border-left: 2px solid #B99A50;
+    padding-left: 25px;
+    margin-left: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* AARTEE BAJAJ - SAME FONT, SLIGHTLY BOLDER */
+
+.header-main .logo-brand-name {
+    font-family: 'Cormorant Garamond', Georgia, serif !important;
+    font-weight: 500 !important;
+}
+
+/* KEEP EXISTING TAGLINE FONT */
+.header-main .logo-brand-tagline {
+    font-family: 'Cormorant Garamond', Georgia, serif !important;
+}
+
+/* MENU */
+
+.header-main .menu-toggle {
+    margin-left: auto;
+    flex-shrink: 0;
+}
+
+/* HEADER TAGLINE SPACING */
+
+.header-tagline {
+    position: relative;
+    clear: both;
+    display: block;
+    margin-top: 12px;
+    padding: 15px 10px;
+    text-align: center;
+    line-height: 1.8;
+}
+
+/* ===== TABLET ===== */
+
+@media (max-width: 900px) and (min-width: 601px) {
+    .header-main .logo-img {
+        width: 140px !important;
+        min-width: 140px !important;
+        max-width: 140px !important;
+    }
+
+    .header-main .logo-brand-text {
+        padding-left: 15px;
+        margin-left: 15px;
+    }
+}
+
+/* ===== MOBILE ===== */
+
+@media (max-width: 600px) {
+
+    .header-main {
+        padding: 12px 8px 22px;
+        min-height: 125px;
+        gap: 5px;
+    }
+
+    .header-main .logo-img {
+        width: 95px !important;
+        min-width: 95px !important;
+        max-width: 95px !important;
+    }
+
+    .header-main .logo-brand-text {
+        padding-left: 10px;
+        margin-left: 10px;
+        border-left: 1.5px solid #B99A50;
+    }
+
+    .header-main .logo-brand-name {
+        font-size: 27px !important;
+        font-weight: 500 !important;
+        white-space: nowrap;
+    }
+
+    .header-main .logo-brand-tagline {
+        font-size: 9px !important;
+        letter-spacing: 1.5px;
+        white-space: nowrap;
+    }
+
+    .header-main .menu-toggle {
+        font-size: 27px;
+        padding: 0;
+    }
+
+    .header-tagline {
+        margin-top: 8px;
+        padding: 12px 8px;
+        font-size: 10px;
+        line-height: 1.9;
+        text-align: center;
+    }
+}
+/* ===== AARTEE BAJAJ HEADER - FINAL FIX ===== */
+
+.header {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    background: #FCFAF6;
+}
+
+/* MAIN HEADER ROW */
+.header .header-main {
+    width: 100%;
+    max-width: 100%;
+    min-height: 0;
+    padding: 15px 3%;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+    border-bottom: 1px solid #DED8CC;
+}
+
+/* LOGO */
+.header .logo {
+    margin: 0 !important;
+    padding: 0 !important;
+    flex-shrink: 0;
+}
+
+.header .logo-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+/* LOGO IMAGE */
+.header .logo-img {
+    width: 190px !important;
+    min-width: 190px !important;
+    max-width: 190px !important;
+    height: auto !important;
+    display: block;
+    transform: none !important;
+}
+
+/* VERTICAL GOLDEN LINE */
+.header .logo-brand-text {
+    border-left: 2px solid #B99A50;
+    margin-left: 25px;
+    padding-left: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* BRAND NAME - KEEP SAME FONT, SLIGHTLY BOLDER */
+.header .logo-brand-name {
+    font-family: 'Cormorant Garamond', Georgia, serif !important;
+    font-weight: 500 !important;
+    font-size: clamp(35px, 4.5vw, 68px) !important;
+    line-height: 1.05;
+    white-space: nowrap;
+    color: #211F19;
+}
+
+/* BRAND TAGLINE */
+.header .logo-brand-tagline {
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+/* HAMBURGER */
+.header .menu-toggle {
+    margin-left: auto;
+    flex-shrink: 0;
+}
+
+/* PROFESSION TAGLINE ROW */
+.header .header-tagline {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    padding: 18px 10px;
+    margin: 0;
+    line-height: 1.8;
+}
+
+/* ===== TABLET AND MOBILE ===== */
+
+@media (max-width: 600px) {
+
+    .header .header-main {
+        padding: 12px 10px;
+        gap: 8px;
+    }
+
+    .header .logo-img {
+        width: 110px !important;
+        min-width: 110px !important;
+        max-width: 110px !important;
+    }
+
+    .header .logo-brand-text {
+        margin-left: 12px;
+        padding-left: 12px;
+        border-left: 1.5px solid #B99A50;
+    }
+
+    .header .logo-brand-name {
+        font-size: 34px !important;
+        font-weight: 500 !important;
+    }
+
+    .header .logo-brand-tagline {
+        font-size: 9px !important;
+        letter-spacing: 1.5px;
+    }
+
+    .header .menu-toggle {
+        font-size: 27px;
+        padding: 0;
+    }
+
+    .header .header-tagline {
+        padding: 12px 8px;
+        font-size: 10px;
+        line-height: 2;
+        text-align: center;
+    }
+}
+/* MOBILE LOGO LEFT ALIGNMENT */
+@media (max-width: 600px) {
+
+    .header .header-main {
+        padding-left: 3px !important;
+        padding-right: 12px !important;
+        gap: 5px;
+    }
+
+    .header .logo {
+        margin-left: 0 !important;
+        padding-left: 0 !important;
+    }
+
+    .header .logo-link {
+        margin-left: 0 !important;
+        padding-left: 0 !important;
+    }
+
+    .header .logo-img {
+        width: 110px !important;
+        min-width: 110px !important;
+        max-width: 110px !important;
+        margin-left: 0 !important;
+    }
+
+    .header .logo-brand-text {
+        margin-left: 10px !important;
+        padding-left: 12px !important;
+    }
+
+    .header .menu-toggle {
+        margin-left: auto !important;
+    }
+}
+@media (max-width: 600px) {
+
+    .header .header-main {
+        padding-left: 0px !important;
+        padding-right: 10px !important;
+    }
+
+    .header .logo,
+    .header .logo-link {
+        margin-left: -8px !important;
+        padding-left: 0 !important;
+    }
+
+    .header .logo-img {
+        margin-left: 0 !important;
+    }
+}
