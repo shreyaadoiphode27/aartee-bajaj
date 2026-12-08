@@ -6085,3 +6085,254 @@ header {
         flex-shrink: 0 !important;
     }
 }
+/* FIX HAMBURGER POSITION */
+.header-main {
+    position: relative !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+}
+
+.header-main #menuToggle {
+    position: absolute !important;
+    right: 35px !important;
+    left: auto !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    margin: 0 !important;
+    z-index: 1001 !important;
+}
+
+/* MOBILE HEADER */
+@media (max-width: 600px) {
+    .header-main #menuToggle {
+        right: 20px !important;
+    }
+}
+
+/* HEADER ALIGNMENT FIX */
+.header-main {
+    position: relative !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    padding: 12px 25px !important;
+    min-height: 115px;
+}
+
+/* LOGO AND BRAND */
+.header-main .logo {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+}
+
+.header-main .logo-link {
+    display: flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+    width: fit-content !important;
+    max-width: calc(100% - 65px) !important;
+    text-decoration: none !important;
+}
+
+.header-main .logo-img {
+    width: 105px !important;
+    height: auto !important;
+    flex-shrink: 0 !important;
+    object-fit: contain !important;
+}
+
+/* BRAND NAME */
+.logo-brand-text {
+    display: flex !important;
+    flex-direction: column !important;
+    white-space: nowrap !important;
+}
+
+.logo-brand-name {
+    font-size: 27px !important;
+    line-height: 1.2 !important;
+}
+
+.logo-brand-tagline {
+    color: #76613B !important;
+    font-size: 10px !important;
+    font-weight: 600 !important;
+    letter-spacing: 2px !important;
+    opacity: 1 !important;
+}
+
+/* HAMBURGER POSITION */
+.header-main #menuToggle {
+    position: absolute !important;
+    right: 25px !important;
+    top: 50% !important;
+    left: auto !important;
+    transform: translateY(-50%) !important;
+    margin: 0 !important;
+    flex-shrink: 0 !important;
+    z-index: 1001 !important;
+}
+
+/* MOBILE ADJUSTMENTS */
+@media (max-width: 600px) {
+
+    .header-main {
+        padding: 10px 20px !important;
+        min-height: 105px;
+    }
+
+    .header-main .logo-link {
+        gap: 10px !important;
+        max-width: calc(100% - 65px) !important;
+    }
+
+    .header-main .logo-img {
+        width: 95px !important;
+    }
+
+    .logo-brand-name {
+        font-size: 24px !important;
+    }
+
+    .logo-brand-tagline {
+        font-size: 9px !important;
+        letter-spacing: 1.5px !important;
+    }
+
+    .header-main #menuToggle {
+        right: 20px !important;
+    }
+}
+
+/* FINAL MOBILE HEADER ALIGNMENT FIX */
+
+@media (max-width: 600px) {
+
+    .header-main {
+        display: flex !important;
+        justify-content: flex-start !important;
+        align-items: center !important;
+        position: relative !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+        padding: 12px 18px !important;
+        min-height: 105px !important;
+    }
+
+    /* Keep logo and brand together on the LEFT */
+    .header-main .logo {
+        display: flex !important;
+        justify-content: flex-start !important;
+        align-items: center !important;
+        flex: 1 1 auto !important;
+        width: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        min-width: 0 !important;
+    }
+
+    .header-main .logo-link {
+        display: flex !important;
+        justify-content: flex-start !important;
+        align-items: center !important;
+        gap: 9px !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        width: auto !important;
+        max-width: calc(100% - 65px) !important;
+    }
+
+    .header-main .logo-img {
+        width: 88px !important;
+        min-width: 88px !important;
+        max-width: 88px !important;
+        height: auto !important;
+        margin: 0 !important;
+        object-fit: contain !important;
+    }
+
+    /* Brand name beside the logo */
+    .logo-brand-text {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        white-space: nowrap !important;
+    }
+
+    .logo-brand-name {
+        font-size: 23px !important;
+        line-height: 1.2 !important;
+    }
+
+    .logo-brand-tagline {
+        color: #76613B !important;
+        font-size: 9px !important;
+        font-weight: 600 !important;
+        letter-spacing: 1.4px !important;
+        opacity: 1 !important;
+    }
+
+    /* Hamburger stays on the FAR RIGHT */
+    .header-main #menuToggle {
+        position: absolute !important;
+        right: 18px !important;
+        left: auto !important;
+        top: 50% !important;
+        transform: translateY(-50%) !important;
+        margin: 0 !important;
+        z-index: 1002 !important;
+    }
+
+}
+
+/* MAKE BRAND TEXT BIGGER AND BOLDER ON MOBILE */
+
+@media (max-width: 600px) {
+
+    .header-main .logo-brand-name {
+        font-size: 27px !important;
+        font-weight: 600 !important;
+        letter-spacing: 0.3px !important;
+        color: #382D23 !important;
+        line-height: 1.25 !important;
+    }
+
+    .header-main .logo-brand-tagline {
+        font-size: 10px !important;
+        font-weight: 700 !important;
+        letter-spacing: 1.7px !important;
+        color: #76613B !important;
+        opacity: 1 !important;
+        margin-top: 3px !important;
+    }
+
+}
+
+/* MOVE LOGO GROUP CLOSER TO THE LEFT EDGE */
+
+@media (max-width: 900px) {
+
+    .header-main {
+        padding-left: 8px !important;
+        padding-right: 20px !important;
+    }
+
+    .header-main .logo {
+        margin-left: -45px !important;
+        padding-left: 0 !important;
+        justify-content: flex-start !important;
+    }
+
+    .header-main .logo-link {
+        margin-left: 0 !important;
+        justify-content: flex-start !important;
+    }
+
+    /* Keep hamburger at the far right */
+    .header-main #menuToggle {
+        right: 20px !important;
+    }
+
+}
