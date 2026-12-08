@@ -6011,3 +6011,77 @@ header {
         z-index: 1000 !important;
     }
 }
+@media (max-width: 768px) {
+
+    .header .navbar {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #fbf8f0;
+        flex-direction: column;
+        padding: 20px;
+        z-index: 9999;
+        box-sizing: border-box;
+    }
+
+    .header .navbar.active {
+        display: flex !important;
+    }
+
+}
+/* HEADER SPACING – DESKTOP AND MOBILE */
+
+.header-main {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    gap: 20px !important;
+}
+
+.header-main .logo {
+    display: flex !important;
+    align-items: center !important;
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    gap: 20px !important;
+}
+
+.header-main .menu-toggle {
+    margin-left: auto !important;
+    flex-shrink: 0 !important;
+}
+
+/* DARKER KEEP IT TOGETHER TEXT */
+
+.header-main .logo p,
+.header-main .logo span,
+.header-main .logo small {
+    color: #76613B !important;
+    opacity: 1 !important;
+}
+
+/* MOBILE HEADER */
+
+@media (max-width: 600px) {
+
+    .header-main {
+        justify-content: space-between !important;
+        padding-left: 25px !important;
+        padding-right: 25px !important;
+        gap: 15px !important;
+    }
+
+    .header-main .logo {
+        flex: 1 1 auto !important;
+        gap: 15px !important;
+    }
+
+    .header-main .menu-toggle {
+        margin-left: auto !important;
+        flex-shrink: 0 !important;
+    }
+}
