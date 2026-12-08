@@ -6336,3 +6336,41 @@ header {
     }
 
 }
+/* MOBILE HEADER TITLES */
+@media (max-width: 600px) {
+
+    .header-tagline {
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        justify-content: center !important;
+        align-items: center !important;
+        white-space: nowrap !important;
+        gap: 5px !important;
+        padding: 12px 3px !important;
+        font-size: clamp(7px, 2.4vw, 9px) !important;
+        letter-spacing: 0.3px !important;
+        line-height: 1.4 !important;
+        overflow: hidden !important;
+    }
+
+    .header-tagline .mobile-hide-title {
+        display: none !important;
+    }
+
+}
+/* INCREASE MOBILE PROFESSIONAL TITLE SIZE */
+
+@media (max-width: 600px) {
+
+    .header-tagline {
+        font-size: clamp(9px, 2.8vw, 11px) !important;
+        font-weight: 600 !important;
+        letter-spacing: 0.5px !important;
+        gap: 6px !important;
+        padding: 13px 4px !important;
+        white-space: nowrap !important;
+        flex-wrap: nowrap !important;
+        justify-content: center !important;
+    }
+
+}
