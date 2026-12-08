@@ -6374,3 +6374,32 @@ header {
     }
 
 }
+
+/* MOBILE HEADER - BOLDER BRANDING */
+
+@media (max-width: 600px) {
+
+    /* Aartee Bajaj */
+    .header-main .logo-brand-name {
+        font-weight: 700 !important;
+        color: #35291F !important;
+        -webkit-text-stroke: 0.35px currentColor;
+    }
+
+    /* KEEP IT TOGETHER */
+    .header-main .logo-brand-tagline {
+        font-weight: 700 !important;
+        color: #66502F !important;
+        letter-spacing: 1.6px !important;
+        opacity: 1 !important;
+    }
+
+    /* VASTU CONSULTANT | VEDIC ASTROLOGER | LIFE COACH */
+    .header-tagline {
+        font-weight: 700 !important;
+        color: #765B2D !important;
+        -webkit-text-stroke: 0.2px currentColor;
+        letter-spacing: 0.5px !important;
+    }
+
+}
